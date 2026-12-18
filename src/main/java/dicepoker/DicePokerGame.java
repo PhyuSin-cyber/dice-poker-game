@@ -5,7 +5,7 @@
  * Project: Dice Poker Game
  */
 
-package coursework2;
+package dicepoker;
 
 /**
  * Controls the main Dice Poker game logic.

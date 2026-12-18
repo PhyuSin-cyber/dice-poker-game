@@ -5,9 +5,10 @@
  * Project: Dice Poker Game
  */
 
-package coursework2;
+package dicepoker;
 
 import javax.swing.JOptionPane;
+
 
 /**
  * Main class that controls the Dice Poker application.

@@ -5,7 +5,7 @@
  * Project: Dice Poker Game
  */
 
-package coursework2;
+package dicepoker;
 
 /**
  * Represents a player's score record in the high score table.

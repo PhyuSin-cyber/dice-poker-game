@@ -5,7 +5,7 @@
  * Project: Dice Poker Game
  */
 
-package coursework2;
+package dicepoker;
 
 /**
  * It represents the result of a single betting round in the Dice Poker game.

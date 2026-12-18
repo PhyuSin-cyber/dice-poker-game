@@ -5,7 +5,7 @@
  * Project: Dice Poker Game
  */
 
-package coursework2;
+package dicepoker;
 
 import java.io.*;
 import java.util.ArrayList;
